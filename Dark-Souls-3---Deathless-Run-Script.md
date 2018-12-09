@@ -1,0 +1,56 @@
+# General Strategy
+Since fire weapons do great damage until fairly late in the game, and you can immediately infuse a weapon with fire post-Iudex Gundyr, we start the game with the fire gem burial gift. Through out the run, we stack vigor and endurance while picking up lots of estus shards, undead bone shards, and titanite to upgrade our survivability and damage. For princes and cinder, we convert the fire weapon to dark and finish the game. Once we max vigor and endurance, we add to vitality to lower incoming damage.
+
+## Gear
+ * Weapon: Long Sword (Knight class starting weapon)
+ * Shield: Knight Shield (Knight class starting shield), later [Grass Crest Shield](https://darksouls3.wiki.fextralife.com/Grass+Crest+Shield)
+ * Armor: Starting Knight class set
+ * Rings:
+   * [Chloranthy Ring](https://darksouls3.wiki.fextralife.com/Chloranthy+Ring)
+   * [Covetous Silver Serpent Ring](https://darksouls3.wiki.fextralife.com/Covetous+Silver+Serpent+Ring)
+   * [Fire Clutch Ring](https://darksouls3.wiki.fextralife.com/Fire+Clutch+Ring) / [Dark Clutch Ring](https://darksouls3.wiki.fextralife.com/Dark+Clutch+Ring)
+   * [Speckled Stoneplate Ring](https://darksouls3.wiki.fextralife.com/Speckled+Stoneplate+Ring)
+
+## Run Script
+Start by choosing a Knight class with a Fire Gem burial item.
+### Cemetary of Ash
+1. Get Firebombs on lower ledge
+2. Get Titanite Shard on top of the sarcophagus (Titanite Shard Count: 1)
+3. Kill Iudex Gundyr, use Firebombs post transformation
+4. Grab two Embers and Homeword Bones along the way to Firelink Shrine
+### Firelink Shrine (1)
+1. Get to roof of Firelink Shrine
+   1. Drop Firebomb for Pump-a-rum (Large Titanite Shard Count: 1)
+   2. Get Estus Shard
+   3. Get Covetous Silver Serpent Ring
+2. Infuse Long Sword with Fire Gem
+3. Reinforce and Allocate Estus Flask (5 Health Charges)
+4. Sell Embers
+5. Level Up:
+   1. +2 Endurance
+   2. +Remaining to Vigor
+6. Go to Highwall of Lothric
+### Highwall of Lothric
+1. Opposite Tower, Kill Abyssal Hallow, get Titanite Shard + Bow (Titanite Shard Count: 2)
+2. (Safety) Light Tower on the Wall Bonfire
+3. Kill Abyssal (Titanite Shard Count: 3)
+4. Get Black Firebombs on awning by Winged Knight
+5. Go to back room (by spear-wielding Lothric Knight), Get Titanite Shard (Titanite Shard Count: 4)
+6. Drop down to Anvil to get Estus Shard
+7. Get Banner, Kill Vordt
+8. Go to Firelink Shrine
+### Firelink Shrine (2)
+1. Sell excess junk, embers, gear, etc.
+2. Reinforce Estus Flask (6 Health Charges)
+3. Reinforce Long Sword (Long Sword + 1, Titanite Shard Count: 2)
+4. Level Up:
+   1. +2 Endurance
+   2. +Remaining to Vigor
+5. Got to Undead Settlement
+### Undead Settlement
+1. Get Alluring Skulls
+2. (Safety) Light second Bonfire
+3. Get Estus Flask Shard by Cleric
+4. Get Titanite Shard (Where? Maybe down side path near hammer undead? Titanite Shard Count: 3)
+5. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 4)
+6. Light Dilapidated Bridge Bonfire, travel to Firelink Shrine
