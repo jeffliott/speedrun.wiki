@@ -49,6 +49,7 @@ Start by choosing a Knight class with a Fire Gem burial item.
    2. +Remaining to Vigor
 6. Got to Undead Settlement
 ### Undead Settlement
+TODO items: Update to get extra shards
 1. Get Alluring Skulls
 2. (Safety) Light second Bonfire
 3. Get Estus Flask Shard by Cleric
