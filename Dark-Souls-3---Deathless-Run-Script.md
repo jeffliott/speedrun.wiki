@@ -51,6 +51,7 @@ Start by choosing a Knight class with a Fire Gem burial item.
 1. Get Alluring Skulls
 2. (Safety) Light second Bonfire
 3. Get Estus Flask Shard by Cleric
-4. Get Titanite Shard (Where? Maybe down side path near hammer undead? Titanite Shard Count: 3)
-5. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 4)
-6. Light Dilapidated Bridge Bonfire, travel to Firelink Shrine
+4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 3)
+5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 4)
+6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 5)
+7. Light Dilapidated Bridge Bonfire, travel to Firelink Shrine
