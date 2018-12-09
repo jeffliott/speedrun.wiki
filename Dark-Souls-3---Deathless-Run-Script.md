@@ -36,8 +36,8 @@ Start by choosing a Knight class with a Fire Gem burial item.
 3. Kill Abyssal (Titanite Shard Count: 3)
 4. Get Black Firebombs on awning by Winged Knight
 5. Go to back room (by spear-wielding Lothric Knight), Get Titanite Shard (Titanite Shard Count: 4)
-6. Drop down to Anvil to get Estus Shard
-7. Get Banner, Kill Vordt
+6. Drop down to Anvil to get Estus Shard and Titanite Shard. (Titanite Shard Count: 5)
+7. Through to fountain, get ember along way to banner and kill Vordt
 8. Go to Firelink Shrine
 ### Firelink Shrine (2)
 1. Sell excess junk, embers, gear, etc.
