@@ -43,14 +43,18 @@ Start by choosing a Knight class with a Fire Gem burial item.
 1. Sell excess junk, embers, gear, etc.
 2. Reinforce Estus Flask (6 Health Charges)
 3. Reinforce Long Sword (Long Sword + 1, Titanite Shard Count: 2)
-4. Level Up:
+4. Buy Graveyard Key
+5. Level Up:
    1. +2 Endurance
    2. +Remaining to Vigor
-5. Got to Undead Settlement
+6. Got to Undead Settlement
 ### Undead Settlement
 1. Get Alluring Skulls
 2. (Safety) Light second Bonfire
 3. Get Estus Flask Shard by Cleric
+   1. Take rope bridge to far side (right)
+   2. Go past bombers, down wooden bridge to get Fire Clutch Ring
+   3. Run Back to step 4 area.
 4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 3)
 5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 4)
 6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 5)
