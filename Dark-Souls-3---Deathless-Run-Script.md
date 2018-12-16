@@ -56,7 +56,9 @@ TODO items: Update to get extra shards
    1. Take rope bridge to far side (right)
    2. Go past bombers, down wooden bridge to get Fire Clutch Ring
    3. Run Back to step 4 area.
-4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 3)
-5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 4)
-6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 5)
+   4. Drop down to Cliff Underside, get Titanite Shard (Titanite Shard Count: 3)
+   5. Light Bonfire and Travel to Undead Settlement BF
+4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 4)
+5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 5)
+6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 6)
 7. Light Dilapidated Bridge Bonfire, travel to Firelink Shrine
