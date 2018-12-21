@@ -31,34 +31,33 @@ Start by choosing a Knight class with a Fire Gem burial item.
    2. +Remaining to Vigor
 6. Go to Highwall of Lothric
 ### Highwall of Lothric
-1. Opposite Tower, Kill Abyssal Hallow, get Titanite Shard + Bow (Titanite Shard Count: 2)
-2. (Safety) Light Tower on the Wall Bonfire
-3. Kill Abyssal (Titanite Shard Count: 3)
+1. Opposite Tower, Kill Pus of Man, get Titanite Shard + Bow (Titanite Shard Count: 2)
+2. (Safety) Light Tower on the Wall Bonfire, Get Titanite Shard (Titanite Shard Count: 3)
+3. Kill Pus of Man (Titanite Shard Count: 4)
 4. Get Black Firebombs on awning by Winged Knight
-5. Go to back room (by spear-wielding Lothric Knight), Get Titanite Shard (Titanite Shard Count: 4)
-6. Drop down to Anvil to get Estus Shard and Titanite Shard. (Titanite Shard Count: 5)
+5. Go to back room (by spear-wielding Lothric Knight), Get Titanite Shard (Titanite Shard Count: 5)
+6. Drop down to Anvil to get Estus Shard and Titanite Shard. (Titanite Shard Count: 6)
 7. Through to fountain, get ember along way to banner and kill Vordt
 8. Go to Firelink Shrine
 ### Firelink Shrine (2)
 1. Sell excess junk, embers, gear, etc.
 2. Reinforce Estus Flask (6 Health Charges)
-3. Reinforce Long Sword (Long Sword + 1, Titanite Shard Count: 2)
-4. Buy Graveyard Key
-5. Level Up:
+3. Reinforce Long Sword (Long Sword + 2, Titanite Shard Count: 0)
+4. Level Up:
    1. +2 Endurance
    2. +Remaining to Vigor
-6. Got to Undead Settlement
+5. Got to Undead Settlement
 ### Undead Settlement
-TODO items: Update to get extra shards
+TODO items: Update to get extra shards in bottom, grave key, morticians ashes
 1. Get Alluring Skulls
 2. (Safety) Light second Bonfire
 3. Get Estus Flask Shard by Cleric
    1. Take rope bridge to far side (right)
    2. Go past bombers, down wooden bridge to get Fire Clutch Ring
    3. Run Back to step 4 area.
-   4. Drop down to Cliff Underside, get Titanite Shard (Titanite Shard Count: 3)
+   4. Drop down to Cliff Underside, get Titanite Shard (Titanite Shard Count: 1)
    5. Light Bonfire and Travel to Undead Settlement BF
-4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 4)
-5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 5)
-6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 6)
+4. Get Titanite Shard against wall between road fork (Titanite Shard Count: 2)
+5. Go left at fork, bottom of the hill get Titanite Shard (Titanite Shard Count: 3)
+6. Go up ladder by Cleric, kill or bait off edge. Get Titanite Shard (Titanite Shard Count: 4)
 7. Light Dilapidated Bridge Bonfire, travel to Firelink Shrine
