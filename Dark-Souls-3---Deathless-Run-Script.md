@@ -14,7 +14,7 @@ Since fire weapons do great damage until fairly late in the game, and you can im
 ## Run Script
 Start by choosing a Knight class with a Fire Gem burial item.
 ### Cemetary of Ash
-1. Get Firebombs on lower ledge
+1. Get Ashen Estus Flask, get Firebombs on lower ledge
 2. Get Titanite Shard on top of the sarcophagus (Titanite Shard Count: 1)
 3. Kill Iudex Gundyr, use Firebombs post transformation
 4. Grab two Embers and Homeword Bones along the way to Firelink Shrine
@@ -25,13 +25,14 @@ Start by choosing a Knight class with a Fire Gem burial item.
    3. Get Covetous Silver Serpent Ring
 2. Infuse Long Sword with Fire Gem
 3. Reinforce and Allocate Estus Flask (5 Health Charges)
-4. Sell Embers
+4. Sell Embers, buy arrows
 5. Level Up:
-   1. +2 Endurance
-   2. +Remaining to Vigor
+   1. +2 Agility
+   2. +Remaining to Endurance
 6. Go to Highwall of Lothric
 ### Highwall of Lothric
 1. Opposite Tower, Kill Pus of Man, get Titanite Shard + Bow (Titanite Shard Count: 2)
+1.1 Kill Dragon (Large Titanite Shard Count: 2)
 2. (Safety) Light Tower on the Wall Bonfire, Get Titanite Shard (Titanite Shard Count: 3)
 3. Kill Pus of Man (Titanite Shard Count: 4)
 4. Get Black Firebombs on awning by Winged Knight
